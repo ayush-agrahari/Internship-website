@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">InternshipHub</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#apply">Apply</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Kickstart Your Career with Top Internships</h1>
+      <p>Gain real-world experience and learn from industry experts.</p>
+      <a href="#apply" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Our Internship Program</h2>
+    <p>Our internship program connects students with top companies 
+       to provide hands-on experience in various fields like Web Development, 
+       Data Science, Marketing, and more.</p>
+  </section>
+
+  <!-- Internships Section -->
+  <section id="internships" class="internships">
+    <h2>Available Internships</h2>
+    <div class="internship-grid">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Work on live projects and enhance your web development skills.</p>
+        <a href="#apply" class="btn">Apply Now</a>
+      </div>
+      <div class="card">
+        <h3>Data Science</h3>
+        <p>Analyze datasets and build predictive models with experts.</p>
+        <a href="#apply" class="btn">Apply Now</a>
+      </div>
+      <div class="card">
+        <h3>Marketing</h3>
+        <p>Learn digital marketing strategies and social media promotions.</p>
+        <a href="#apply" class="btn">Apply Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Application Form -->
+  <section id="apply" class="apply">
+    <h2>Apply for Internship</h2>
+    <form id="applicationForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="text" id="skills" placeholder="Your Skills" required>
+      <input type="file" id="resume" accept=".pdf,.doc,.docx" required>
+      <button type="submit" class="btn">Submit Application</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="cname" placeholder="Your Name" required>
+      <input type="email" id="cemail" placeholder="Your Email" required>
+      <textarea id="cmessage" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 InternshipHub | All Rights Reserved</p>
+    <div class="socials">
+      <a href="#">🌐</a>
+      <a href="#">🐦</a>
+      <a href="#">📘</a>
+      <a href="#">📸</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
